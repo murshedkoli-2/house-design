@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>House Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef0ec;--paper:#f8f9f6;--ink:#1f2622;--muted:#5d675f;--line:#c9cfc8;--brick:#a94a2b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#151916;--paper:#1d221f;--ink:#e4e8e2;--muted:#9aa59c;--line:#36403a;--brick:#e0805e;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;
+  padding:3rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px))}
+main{max-width:860px;margin:0 auto;display:grid;gap:1.5rem}
+.eyebrow{font:600 .75rem/1 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--brick)}
+h1{font:800 clamp(2.2rem,1.4rem + 3vw,3.4rem)/1.05 "Archivo","Arial Narrow",sans-serif;font-stretch:80%;margin:0}
+p{margin:0;color:var(--muted);max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+a.card{display:grid;gap:.4rem;padding:1.25rem;background:var(--paper);border:1px solid var(--line);color:inherit;text-decoration:none;transition:border-color .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--ink);outline:none}
+a.card h2{margin:0;font:700 1.4rem/1.1 "Archivo",sans-serif;font-stretch:85%}
+a.card span{font:600 .8rem "JetBrains Mono",monospace;color:var(--brick)}
+</style>
+</head>
+<body>
+<main>
+  <span class="eyebrow">Top floor · rooftop flat</span>
+  <h1>House Design</h1>
+  <p>The top floor as built: a computer studio, living room, Bedroom 2, bathroom and toilet, two balconies and the 20' × 20' front terrace, with the size fixes and the new interior for every room.</p>
+  <div class="cards">
+    <a class="card" href="plan.html"><span>Plan + interiors</span><h2>Floor plan and room design</h2><p>Furnished plan, eight fixes that don't touch the walls, standard sizes, and a design for every room.</p></a>
+    <a class="card" href="3d.html"><span>3D model</span><h2>3D room views</h2><p>Turn each room in a cut-away model, or stand inside it at eye level.</p></a>
+  </div>
+</main>
+</body>
+</html>
